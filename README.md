@@ -18,16 +18,12 @@
 ## About Me
 
 I'm a Systems Engineering student at [Universidad del Magdalena](https://unimagdalena.edu.co/) and a Backend Developer focused on **Java, Spring Boot and software architecture**.
-
-I enjoy designing maintainable, secure and scalable backend solutions, applying software engineering principles and modern development practices throughout the software development lifecycle.
-
 - Developing RESTful APIs, authentication systems and database-driven applications.
 - Applying SOLID principles, Clean Architecture and microservices patterns.
 - Working with relational and NoSQL databases, caching strategies and distributed systems.
 - Implementing automated testing and CI/CD pipelines with GitHub Actions, Maven and Docker.
 - Deploying containerized applications to Microsoft Azure.
 - Working with Spec-Driven Development to define, implement and validate software requirements.
-
 <br/>
 
 ## Tech Stack
