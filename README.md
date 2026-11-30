@@ -11,6 +11,7 @@
   <img alt="Night Coding" src="https://raw.githubusercontent.com/AVS1508/AVS1508/master/assets/Night-Coding.gif" align="right"/>
 </a>
 
+<br/>
 
 I'm a Systems Engineering student at [Universidad del Magdalena](https://unimagdalena.edu.co/) and a Backend Developer focused on **Java, Spring Boot and software architecture**.
 - Developing RESTful APIs, authentication systems and database-driven applications.
@@ -19,7 +20,6 @@ I'm a Systems Engineering student at [Universidad del Magdalena](https://unimagd
 - Implementing automated testing and CI/CD pipelines with GitHub Actions, Maven and Docker.
 - Deploying containerized applications to Microsoft Azure.
 - Working with Spec-Driven Development to define, implement and validate software requirements.
-<br/>
 
 ## Tech Stack
 
