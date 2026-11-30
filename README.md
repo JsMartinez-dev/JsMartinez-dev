@@ -15,13 +15,20 @@
   <img alt="Night Coding" src="https://raw.githubusercontent.com/AVS1508/AVS1508/master/assets/Night-Coding.gif" align="right"/>
 </a>
 
+## About Me
 
-- Backend Developer focused on **Java and Spring Boot**, developing REST APIs, authentication systems, and database-driven applications.
-- Systems Engineering student at [Universidad del Magdalena](https://unimagdalena.edu.co/).
-- Building automated **CI/CD pipelines with GitHub Actions**, integrating Maven tests, Docker image publishing, and cloud deployment.
-- Open to **Backend Developer internships, junior opportunities, and freelance projects**.
+I'm a Systems Engineering student at [Universidad del Magdalena](https://unimagdalena.edu.co/) and a Backend Developer focused on **Java, Spring Boot and software architecture**.
 
-<br/><br/><br/>
+I enjoy designing maintainable, secure and scalable backend solutions, applying software engineering principles and modern development practices throughout the software development lifecycle.
+
+- Developing RESTful APIs, authentication systems and database-driven applications.
+- Applying SOLID principles, Clean Architecture and microservices patterns.
+- Working with relational and NoSQL databases, caching strategies and distributed systems.
+- Implementing automated testing and CI/CD pipelines with GitHub Actions, Maven and Docker.
+- Deploying containerized applications to Microsoft Azure.
+- Working with Spec-Driven Development to define, implement and validate software requirements.
+
+<br/>
 
 ## Tech Stack
 
@@ -29,8 +36,6 @@
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)&nbsp;
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)&nbsp;
-![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white)&nbsp;
-![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white)&nbsp;
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)&nbsp;
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)&nbsp;
 ![REST APIs](https://img.shields.io/badge/REST_APIs-005571?style=for-the-badge&logo=swagger&logoColor=white)&nbsp;
@@ -44,19 +49,32 @@
 ![DynamoDB](https://img.shields.io/badge/DynamoDB-4053D6?style=for-the-badge&logo=amazondynamodb&logoColor=white)&nbsp;
 
 
-### Cloud - DevOps & Tools 
+### Cloud & DevOps
 
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)&nbsp;
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)&nbsp;
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)&nbsp;
-![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black)&nbsp;
-![Microsoft Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0id2hpdGUiIGQ9Ik04IDJoN0w3IDIySDBMOCAyem04IDEgOCAxOUgxMGwtNS01aDEyTDEyIDV6Ii8+PC9zdmc%2B)&nbsp;![Flyway](https://img.shields.io/badge/Flyway-CC0200?style=for-the-badge&logo=flyway&logoColor=white)&nbsp;
-![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white)&nbsp;
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)&nbsp;
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)&nbsp;
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)&nbsp;
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![Microsoft Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0id2hpdGUiIGQ9Ik04IDJoN0w3IDIySDBMOCAyem04IDEgOCAxOUgxMGwtNS01aDEyTDEyIDV6Ii8+PC9zdmc%2B)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
-<!-- STATS -->
+### Testing & Development Tools
+
+![JUnit 5](https://img.shields.io/badge/JUnit_5-25A162?style=for-the-badge&logo=junit5&logoColor=white)
+![Mockito](https://img.shields.io/badge/Mockito-78A641?style=for-the-badge)
+![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white)
+
+### Software Architecture & Engineering Practices
+
+![Clean Architecture](https://img.shields.io/badge/Clean_Architecture-2563EB?style=for-the-badge&logo=blueprint&logoColor=white)
+![SOLID](https://img.shields.io/badge/SOLID_Principles-7C3AED?style=for-the-badge&logo=codefactor&logoColor=white)
+![Microservices](https://img.shields.io/badge/Microservices-0891B2?style=for-the-badge&logo=diagramsdotnet&logoColor=white)
+![Event Driven](https://img.shields.io/badge/Event_Driven_Architecture-D97706?style=for-the-badge&logo=apachekafka&logoColor=white)
+![SDD](https://img.shields.io/badge/Spec_Driven_Development-059669?style=for-the-badge&logo=markdown&logoColor=white)
+![CI/CD](https://img.shields.io/badge/CI%2FCD-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+
 ## GitHub Stats
 
 <div align="center">
