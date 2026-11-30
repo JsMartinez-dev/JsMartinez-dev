@@ -7,11 +7,13 @@
   <a href="https://portafolio-ag57.vercel.app/es/" target="_blank"><img src="https://img.shields.io/badge/Mi_portafolio-021d44?style=for-the-badge&logo=google-chrome&logoColor=8eb4ce" alt="Mi portafolio"/></a>
 </div>
 
+<br/>
+
 <a target="_blank" align="center">
   <img alt="Night Coding" src="https://raw.githubusercontent.com/AVS1508/AVS1508/master/assets/Night-Coding.gif" align="right"/>
 </a>
 
-<br/>
+
 
 I'm a Systems Engineering student at [Universidad del Magdalena](https://unimagdalena.edu.co/) and a Backend Developer focused on **Java, Spring Boot and software architecture**.
 - Developing RESTful APIs, authentication systems and database-driven applications.
@@ -64,7 +66,6 @@ I'm a Systems Engineering student at [Universidad del Magdalena](https://unimagd
 ![Microservices](https://img.shields.io/badge/Microservices-0891B2?style=for-the-badge&logo=diagramsdotnet&logoColor=white)
 ![Event Driven](https://img.shields.io/badge/Event_Driven_Architecture-D97706?style=for-the-badge&logo=apachekafka&logoColor=white)
 ![SDD](https://img.shields.io/badge/Spec_Driven_Development-059669?style=for-the-badge&logo=markdown&logoColor=white)
-![CI/CD](https://img.shields.io/badge/CI%2FCD-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 
 ## GitHub Stats
 
