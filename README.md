@@ -50,7 +50,6 @@ I'm a Systems Engineering student at [Universidad del Magdalena](https://unimagd
 ![Clean Architecture](https://img.shields.io/badge/Clean_Architecture-2563EB?style=for-the-badge&logo=blueprint&logoColor=white)
 ![SOLID](https://img.shields.io/badge/SOLID_Principles-7C3AED?style=for-the-badge&logo=codefactor&logoColor=white)
 ![Microservices](https://img.shields.io/badge/Microservices-0891B2?style=for-the-badge&logo=diagramsdotnet&logoColor=white)
-![Event Driven](https://img.shields.io/badge/Event_Driven_Architecture-D97706?style=for-the-badge&logo=apachekafka&logoColor=white)
 ![SDD](https://img.shields.io/badge/Spec_Driven_Development-059669?style=for-the-badge&logo=markdown&logoColor=white)
 
 ## GitHub Stats
